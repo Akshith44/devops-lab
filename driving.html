@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Driver License</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f0f2f5;
+            margin: 0;
+        }
+
+        .license-card {
+            width: 450px;
+            height: 280px;
+            background: linear-gradient(135deg, #ffffff 0%, #e0eafc 100%);
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            border: 1px solid #ccc;
+            padding: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Decorative Header */
+        .header {
+            border-bottom: 2px solid #0056b3;
+            margin-bottom: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .header h2 {
+            margin: 0;
+            color: #0056b3;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+        }
+
+        /* Layout Sections */
+        .content {
+            display: flex;
+            gap: 20px;
+        }
+
+        .photo-box {
+            width: 120px;
+            height: 150px;
+            background-color: #ddd;
+            border: 2px solid #999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+            color: #666;
+        }
+
+        .details {
+            flex-grow: 1;
+        }
+
+        .field {
+            margin-bottom: 8px;
+        }
+
+        .label {
+            font-size: 0.65rem;
+            color: #555;
+            text-transform: uppercase;
+            display: block;
+        }
+
+        .value {
+            font-size: 0.9rem;
+            font-weight: bold;
+            color: #222;
+        }
+
+        .id-number {
+            color: #d9534f;
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        /* Hologram effect */
+        .hologram {
+            position: absolute;
+            bottom: 20px;
+            right: 20px;
+            width: 60px;
+            height: 60px;
+            background: radial-gradient(circle, rgba(255,255,255,0.8) 0%, rgba(200,200,255,0.2) 100%);
+            border-radius: 50%;
+            opacity: 0.6;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="license-card">
+        <div class="header">
+            <h2>Driver License</h2>
+            <span style="font-size: 0.7rem; font-weight: bold;">SAMPLE STATE</span>
+        </div>
+
+        <div class="content">
+            <div class="photo-box">
+                PHOTO
+            </div>
+
+            <div class="details">
+                <div class="field">
+                    <span class="label">License Number</span>
+                    <span class="value id-number">DL-9988776655</span>
+                </div>
+                <div class="field">
+                    <span class="label">Full Name</span>
+                    <span class="value">Anil</span>
+                </div>
+                <div class="field">
+                    <span class="label">Date of Birth</span>
+                    <span class="value">01 JAN 1995</span>
+                </div>
+                <div class="field">
+                    <span class="label">Address</span>
+                    <span class="value">123 Web Dev Lane, Syntax City</span>
+                </div>
+                <div class="field" style="display: flex; gap: 20px;">
+                    <div>
+                        <span class="label">Class</span>
+                        <span class="value">C</span>
+                    </div>
+                    <div>
+                        <span class="label">Expires</span>
+                        <span class="value">12/2030</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hologram"></div>
+    </div>
+
+</body>
+</html>
